@@ -4,11 +4,11 @@
 
 Name:		openconnect
 Version:	9.21
-Release:	1
+Release:	2
 Summary:	Open client for Cisco AnyConnect VPN
 Group:		Networking/Other
 License:	LGPLv2+
-Url:		https://www.infradead.org/openconnect.html
+Url:		https://www.infradead.org/openconnect/
 # use sailfish branch
 # https://git.sailfishos.org/mirror/openconnect/tree/master
 Source0:	ftp://ftp.infradead.org/pub/openconnect/%{name}-%{version}.tar.gz
